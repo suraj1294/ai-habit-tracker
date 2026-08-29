@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ${VITE_API_URL:-/api}
+    restart: unless-stopped
+    env_file: ./backend/.env
+    environment:
+      FRONTEND_APP: ${FRONTEND_APP:-vue}
+    ports:
+      - "8000:8000"
