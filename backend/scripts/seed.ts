@@ -1,4 +1,4 @@
-import dotenv from "dotenv";
+import { config } from "dotenv";
 import mongoose from "mongoose";
 import { format, subDays, startOfDay, addHours, addMinutes } from "date-fns";
 
@@ -10,7 +10,7 @@ declare global {
   }
 }
 
-dotenv.config({ path: ".env" });
+config({ path: ".env" });
 
 const MONGO_URI = process.env.MONGO_URI;
 const EMAIL = "alex@ai-tracker.com";
