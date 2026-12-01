@@ -86,6 +86,18 @@ const submit = async (e: Event) => {
           <button type="submit" class="btn-primary w-full py-3" :disabled="loading">
             {{ loading ? 'Signing in...' : 'Sign in' }}
           </button>
+          <button
+            type="button"
+            class="btn-seconday w-full py-3"
+            @click="
+              () => {
+                email = 'alex@ai-tracker.com'
+                password = 'password123'
+              }
+            "
+          >
+            Use demo
+          </button>
         </form>
         <div class="text-center mt-5 text-sm text-soft">
           Don't have an account?
